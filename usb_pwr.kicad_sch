@@ -2659,18 +2659,6 @@
 		(uuid "2cee3586-1096-4044-a206-6cfd3942182e")
 	)
 	(junction
-		(at 177.8 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "42f10fc0-9361-4151-b7bf-ef83bcab0e9d")
-	)
-	(junction
-		(at 177.8 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "54c69070-b95f-45fc-bee5-db0bfba2afe4")
-	)
-	(junction
 		(at 132.08 156.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2873,16 +2861,6 @@
 			(type default)
 		)
 		(uuid "13d96789-8652-44fb-8872-a5c5131b0152")
-	)
-	(wire
-		(pts
-			(xy 177.8 106.68) (xy 177.8 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19a2ecba-538d-4923-b34e-67fdc37ce80d")
 	)
 	(wire
 		(pts
@@ -3093,16 +3071,6 @@
 			(type default)
 		)
 		(uuid "4e3af62e-f39c-4d6d-975a-23b8c4c171a7")
-	)
-	(wire
-		(pts
-			(xy 177.8 114.3) (xy 177.8 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fd809f1-1e24-4a7d-97b5-57f34f5fc09b")
 	)
 	(wire
 		(pts
@@ -3376,16 +3344,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 106.68) (xy 177.8 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a80814f0-3c45-4271-8679-b881c9829adf")
-	)
-	(wire
-		(pts
 			(xy 129.54 146.05) (xy 129.54 151.13)
 		)
 		(stroke
@@ -3553,6 +3511,16 @@
 			(type default)
 		)
 		(uuid "d40de36f-5efc-4ac0-9333-bf856d0fb348")
+	)
+	(wire
+		(pts
+			(xy 177.8 96.52) (xy 177.8 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d500bae8-4068-4379-ab85-86e292290224")
 	)
 	(wire
 		(pts
@@ -4874,6 +4842,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 177.8 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "68d610de-3c4a-4912-98a0-8d427ba750db")
+		(property "Reference" "#PWR074"
+			(at 177.8 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 177.8 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 177.8 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "caddad9f-fa30-4a6c-b358-e4056cb66462")
+		)
+		(instances
+			(project "mcdongle"
+				(path "/5739acac-4605-40df-8354-0c1223c298bf/c65af5f8-351b-4e2c-a9b4-80c8c1bb076b"
+					(reference "#PWR074")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 111.76 63.5 270)
 		(unit 1)
@@ -5703,84 +5749,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 177.8 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b8aefd2e-da1d-490b-a4af-df2a5c6af24f")
-		(property "Reference" "#PWR017"
-			(at 177.8 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 177.8 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 177.8 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 177.8 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "795445ac-6371-4a77-8bbb-7f099c0457cc")
-		)
-		(instances
-			(project "mcdongle"
-				(path "/5739acac-4605-40df-8354-0c1223c298bf/c65af5f8-351b-4e2c-a9b4-80c8c1bb076b"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VBUS")
 		(at 165.1 96.52 0)
 		(unit 1)
@@ -6124,87 +6092,6 @@
 			(project "mcdongle"
 				(path "/5739acac-4605-40df-8354-0c1223c298bf/c65af5f8-351b-4e2c-a9b4-80c8c1bb076b"
 					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 177.8 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dbb3f932-cfff-46d8-9800-233bac4a9449")
-		(property "Reference" "C18"
-			(at 175.26 110.4899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "2.2u"
-			(at 175.26 113.0299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 177.8 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 177.8 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8574e8cf-7135-4c81-b1d8-72e999087548")
-		)
-		(pin "2"
-			(uuid "6b3a9b8e-4fc5-43c0-a2c3-ffb9cd55acc7")
-		)
-		(instances
-			(project "mcdongle"
-				(path "/5739acac-4605-40df-8354-0c1223c298bf/c65af5f8-351b-4e2c-a9b4-80c8c1bb076b"
-					(reference "C18")
 					(unit 1)
 				)
 			)
