@@ -1826,7 +1826,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 123.19) (xy 189.23 123.19)
+			(xy 182.88 125.73) (xy 189.23 125.73)
 		)
 		(stroke
 			(width 0)
@@ -1876,7 +1876,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 125.73) (xy 189.23 125.73)
+			(xy 182.88 123.19) (xy 189.23 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2339,7 +2339,7 @@
 	)
 	(hierarchical_label "MIC_SENSE"
 		(shape input)
-		(at 189.23 123.19 0)
+		(at 189.23 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2383,7 +2383,7 @@
 	)
 	(hierarchical_label "SDAC_nRST"
 		(shape input)
-		(at 189.23 125.73 0)
+		(at 189.23 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)

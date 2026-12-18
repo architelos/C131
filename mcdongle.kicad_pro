@@ -107,7 +107,7 @@
         "items_not_allowed": "error",
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
-        "lib_footprint_mismatch": "warning",
+        "lib_footprint_mismatch": "ignore",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
@@ -212,7 +212,8 @@
       "track_widths": [
         0.0,
         0.1,
-        0.25
+        0.25,
+        0.5
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -761,7 +762,7 @@
         "uuid": "5739acac-4605-40df-8354-0c1223c298bf"
       }
     ],
-    "used_designators": "U1-6,D1-6,D9,#PWR1-56,#PWR58-74,C1-38,Y1-3,R1-11,TP1-3,P1,J1-3",
+    "used_designators": "U1-6,D1-6,D9,#PWR1-56,#PWR58-75,C1-38,Y1-3,R1-11,TP1-3,P1,J1-3",
     "variants": []
   },
   "sheets": [
