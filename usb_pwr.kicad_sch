@@ -4389,7 +4389,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TVS"
+		(property "Value" "TVS_PWR"
 			(at 137.16 137.1599 90)
 			(show_name no)
 			(do_not_autoplace no)
