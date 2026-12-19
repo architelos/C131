@@ -2180,7 +2180,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
+		(property "Footprint" "mcdongle:D_SOD-882"
 			(at 252.73 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2496,7 +2496,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
+		(property "Footprint" "mcdongle:D_SOD-882"
 			(at 262.89 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2657,7 +2657,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_KoreanHropartsElec_PJ-320D-4A_Horizontal"
+		(property "Footprint" "mcdongle:PJ-320D-4A"
 			(at 279.4 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2744,7 +2744,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
+		(property "Footprint" "mcdongle:D_SOD-882"
 			(at 242.57 104.14 0)
 			(hide yes)
 			(show_name no)

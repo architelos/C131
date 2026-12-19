@@ -2141,7 +2141,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:DHWQFN-14-1EP_2.5x3mm_P0.5mm_EP1x1.5mm"
+		(property "Footprint" "mcdongle:TXU0204BQAR"
 			(at 148.59 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -2599,7 +2599,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
+		(property "Footprint" "mcdongle:TCA9406DCUR"
 			(at 148.59 86.36 0)
 			(hide yes)
 			(show_name no)

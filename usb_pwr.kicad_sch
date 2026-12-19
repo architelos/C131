@@ -3952,7 +3952,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm"
+		(property "Footprint" "mcdongle:TLV751180330PDSQR"
 			(at 209.55 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4163,7 +4163,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
+		(property "Footprint" "mcdongle:D_SOD-882"
 			(at 134.62 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4400,7 +4400,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
+		(property "Footprint" "mcdongle:D_SOD-882"
 			(at 134.62 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -5033,7 +5033,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
+		(property "Footprint" "mcdongle:D_SOD-882"
 			(at 129.54 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -6285,7 +6285,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "mcdongle:TYPE-C-31-M-12"
 			(at 107.95 146.05 0)
 			(hide yes)
 			(show_name no)

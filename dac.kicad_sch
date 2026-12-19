@@ -3556,7 +3556,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:TQFN-40-1EP_5x5mm_P0.4mm_EP3.5x3.5mm"
+		(property "Footprint" "mcdongle:CS43131-CNZR"
 			(at 143.256 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4570,7 +4570,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
+		(property "Footprint" "mcdongle:Crystal_4P_2016"
 			(at 109.22 85.09 0)
 			(hide yes)
 			(show_name no)

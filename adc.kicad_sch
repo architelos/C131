@@ -2572,7 +2572,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:VQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
+		(property "Footprint" "mcdongle:TLV320ADC3100IRGER"
 			(at 132.08 114.3 0)
 			(hide yes)
 			(show_name no)

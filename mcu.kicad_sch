@@ -2772,7 +2772,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
+		(property "Footprint" "mcdongle:Crystal_4P_2016"
 			(at 132.08 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3270,7 +3270,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm"
+		(property "Footprint" "mcdongle:AT32F405KBU7-4"
 			(at 162.56 125.73 0)
 			(hide yes)
 			(show_name no)

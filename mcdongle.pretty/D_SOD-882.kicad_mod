@@ -1,0 +1,190 @@
+(footprint "D_SOD-882"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SOD-882, DFN1006-2, body 1.0 x 0.6 x 0.48mm, pitch 0.65mm, https://assets.nexperia.com/documents/package-information/SOD882.pdf")
+	(tags "Diode SOD882 DFN1006-2")
+	(property "Reference" "D5"
+		(at 0 -1.35 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d334bfc7-8795-40d9-ac1e-a04569082571")
+		(effects
+			(font
+				(size 0.4 0.4)
+			)
+		)
+	)
+	(property "Value" "TVS"
+		(at 0 1.35 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b5685917-4099-45c3-bc16-42e8abf95a1f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b908321d-58db-402e-9b7d-b4f08f3755e7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b9305f09-34c0-4a83-b98f-0db71ddba413")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
+	(sheetname "/USB and Power/")
+	(sheetfile "usb_pwr.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.81 -0.610001)
+		(end 0 -0.610001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9399b413-06ca-4212-94c6-2f67b2c46507")
+	)
+	(fp_line
+		(start -0.799999 -0.6)
+		(end -0.799999 0.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "076094d7-e67d-40eb-9406-fad404fecf25")
+	)
+	(fp_line
+		(start -0.799999 -0.6)
+		(end 0.799999 -0.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b18498c5-806c-46bb-a077-292636ffa3e9")
+	)
+	(fp_line
+		(start 0.799999 -0.6)
+		(end 0.799999 0.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2cc53554-03de-43f1-9e00-e2b9bc7fac29")
+	)
+	(fp_line
+		(start 0.799999 0.6)
+		(end -0.799999 0.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3239cddd-e375-4b2e-a579-cfda4b03c1bc")
+	)
+	(fp_line
+		(start -0.499999 -0.3)
+		(end 0.499999 -0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c67842b9-29ae-43e0-a9a1-4c4fbb93feac")
+	)
+	(fp_line
+		(start -0.499999 0.3)
+		(end -0.499999 -0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0bdd74fa-442d-42a3-a121-09940bfd6ab9")
+	)
+	(fp_line
+		(start 0.499999 -0.3)
+		(end 0.499999 0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "00c248c9-4c83-46e8-92ee-b5ca0efe0805")
+	)
+	(fp_line
+		(start 0.499999 0.3)
+		(end -0.499999 0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f54a4893-3f6e-46ee-ac02-8b9c352eb5dc")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b8d10189-a215-49b6-b69a-b04a5057f137")
+		(effects
+			(font
+				(size 0.4 0.4)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.349999 0)
+		(size 0.4 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_paste_margin 0)
+		(uuid "a5acbb3e-a385-485d-9b7c-58d1f62e2d85")
+	)
+	(pad "2" smd roundrect
+		(at 0.349999 0)
+		(size 0.4 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_paste_margin 0)
+		(uuid "2b6a9f5c-6adc-4b02-9ae2-7767925b855f")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-882.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
