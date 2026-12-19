@@ -2772,7 +2772,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mcdongle:Crystal_4P_2016"
+		(property "Footprint" "mcdongle:Crystal_4P_2520"
 			(at 132.08 110.49 0)
 			(hide yes)
 			(show_name no)
