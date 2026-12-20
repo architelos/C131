@@ -1,0 +1,152 @@
+(footprint "Jumper_1x1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SMD Solder Jumper, 1x1.5mm Pads, 0.3mm gap, open")
+	(tags "solder jumper open")
+	(property "Reference" "REF**"
+		(at 0 -1.8 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "385a5359-7a09-47bd-a481-f70487607374")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f5b0297c-e197-41fc-856d-b568a7aaf58d")
+		(effects
+			(font
+				(size 0.4 0.4)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0e5d659a-9f7d-475e-b907-7e644ce32fcb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "226ae283-2b8d-4a60-9ea8-cd551be516d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(zone_connect 1)
+	(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.4 -0.75)
+		(end 1.4 -0.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e7df9499-24e4-4214-9ed7-be7f3a62b3cc")
+	)
+	(fp_line
+		(start -1.4 0.75)
+		(end -1.4 -0.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a2418cae-5250-4605-a091-7f5edb48a9fe")
+	)
+	(fp_line
+		(start 1.4 -0.75)
+		(end 1.4 0.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "44ec67af-f499-4042-86f6-7ae57d1e950d")
+	)
+	(fp_line
+		(start 1.4 0.75)
+		(end -1.4 0.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0dfd2a84-e25d-4aab-bfa4-3ab77fcd06f8")
+	)
+	(fp_line
+		(start -1.65 -1)
+		(end -1.65 1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1c8af333-66e9-4b05-9435-15ee3ff14c6e")
+	)
+	(fp_line
+		(start -1.65 -1)
+		(end 1.65 -1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d4b4ae06-f090-49de-841f-13f70b380a31")
+	)
+	(fp_line
+		(start 1.65 1)
+		(end -1.65 1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "65eb9e62-ac04-4295-8510-1ab875dcf5b1")
+	)
+	(fp_line
+		(start 1.65 1)
+		(end 1.65 -1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "aee0b050-3032-459e-bfb9-aafdfbb906e7")
+	)
+	(pad "1" smd rect
+		(at -0.65 0)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(uuid "f5bf6b09-1179-47e0-92cb-18611ca52514")
+	)
+	(pad "2" smd rect
+		(at 0.65 0)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(uuid "4386ad05-3328-4244-8299-725317283bad")
+	)
+	(embedded_fonts no)
+)

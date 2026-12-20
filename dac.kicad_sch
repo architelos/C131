@@ -1853,6 +1853,12 @@
 		(uuid "6fedb04b-f498-4e8e-b4fb-df5b4ee9c424")
 	)
 	(junction
+		(at 184.15 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0311b161-baa2-4a54-b0fb-e0c03a13aee8")
+	)
+	(junction
 		(at 186.69 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1929,6 +1935,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "935cfd80-a850-4ea2-8a24-53516e87cf6c")
+	)
+	(junction
+		(at 173.99 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a12d412d-4d5c-4441-8348-c3a59e99c12f")
 	)
 	(junction
 		(at 205.74 69.85)
@@ -2019,6 +2031,16 @@
 			(type default)
 		)
 		(uuid "080bedf2-329a-44b3-b392-88da297580c9")
+	)
+	(wire
+		(pts
+			(xy 184.15 80.01) (xy 196.85 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0db8c507-2c0c-4043-a015-c953697e5636")
 	)
 	(wire
 		(pts
@@ -2179,6 +2201,16 @@
 			(type default)
 		)
 		(uuid "49e56d0a-a583-4bde-a4cb-87e973783ecf")
+	)
+	(wire
+		(pts
+			(xy 173.99 74.93) (xy 184.15 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a349f84-a766-42cd-925b-23eb0cfa059a")
 	)
 	(wire
 		(pts
@@ -2512,7 +2544,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 80.01) (xy 196.85 80.01)
+			(xy 173.99 80.01) (xy 184.15 80.01)
 		)
 		(stroke
 			(width 0)
@@ -4333,7 +4365,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 173.99 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5195,6 +5227,87 @@
 			(project "mcdongle"
 				(path "/5739acac-4605-40df-8354-0c1223c298bf/1bd88028-3f0b-4168-b137-55f761eb23b3"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 184.15 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c2466433-c193-47a8-ba46-c20b73a9ade2")
+		(property "Reference" "C40"
+			(at 186.69 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "15u"
+			(at 186.69 78.7399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 184.15 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 184.15 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "73bf24f6-c410-423f-a311-d92694f8d67b")
+		)
+		(pin "2"
+			(uuid "009b0d97-9a37-4d14-b115-3b9cccd6b559")
+		)
+		(instances
+			(project "mcdongle"
+				(path "/5739acac-4605-40df-8354-0c1223c298bf/1bd88028-3f0b-4168-b137-55f761eb23b3"
+					(reference "C40")
 					(unit 1)
 				)
 			)
