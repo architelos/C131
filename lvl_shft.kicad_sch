@@ -2284,28 +2284,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C5187479"
-			(at 148.59 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "TI(德州仪器)"
-			(at 148.59 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MFR" "Texas Instruments"
 			(at 148.59 124.46 0)
 			(hide yes)
@@ -2842,28 +2820,6 @@
 			)
 		)
 		(property "Description" "2-bit bidirectional I2C level translator, 1.65-3.6V A / 2.3-5.5V B, VSSOP-8"
-			(at 148.59 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C840107"
-			(at 148.59 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "TI(德州仪器)"
 			(at 148.59 78.74 0)
 			(hide yes)
 			(show_name no)

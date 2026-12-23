@@ -4134,28 +4134,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C47090436"
-			(at 147.32 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "ARTERY(雅特力)"
-			(at 147.32 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MFR" "Artery Technology"
 			(at 147.32 116.84 0)
 			(hide yes)

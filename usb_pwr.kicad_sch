@@ -4238,28 +4238,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C5370430"
-			(at 95.25 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "韩国韩荣"
-			(at 95.25 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KLC_S3.3" ""
 			(at 95.25 67.31 0)
 			(hide yes)
@@ -4537,28 +4515,6 @@
 			)
 		)
 		(property "Description" "Dual 500mA LDO, fixed 1.8V/3.3V, 1.5-6V input, independent enables, WSON-10 2x2mm"
-			(at 209.55 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2873370"
-			(at 209.55 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "TI(德州仪器)"
 			(at 209.55 90.17 0)
 			(hide yes)
 			(show_name no)

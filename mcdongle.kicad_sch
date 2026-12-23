@@ -2028,7 +2028,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e8da208-9443-45b4-b786-f333fc369ba0")
 		(property "Reference" "NT1"
