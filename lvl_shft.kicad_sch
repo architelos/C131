@@ -2324,7 +2324,7 @@
 				)
 			)
 		)
-		(property "Description" "SN74AXC4T774BQBR"
+		(property "Description" "SPI 310Mbps 1 4 WQFN-16(2.5x3.5) Translators, Level Shifters RoHS"
 			(at 149.86 127 0)
 			(hide yes)
 			(show_name no)
@@ -2347,6 +2347,39 @@
 			)
 		)
 		(property "Manufacturer" "TI(德州仪器)"
+			(at 149.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2862903"
+			(at 149.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR" "Texas Instruments"
+			(at 149.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74AXC4T774BQBR"
 			(at 149.86 127 0)
 			(hide yes)
 			(show_name no)

@@ -10616,7 +10616,7 @@
 				)
 			)
 		)
-		(property "Description" "SN74AXC4T774BQBR"
+		(property "Description" "SPI 310Mbps 1 4 WQFN-16(2.5x3.5) Translators, Level Shifters RoHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10658,6 +10658,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5134a091-0316-4c44-8631-aca73c0a3d91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC#" "C2862903"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45fa5aa6-0050-4535-ab96-6938cd34eac2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR" "Texas Instruments"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9bdee601-e9d4-4d5d-ba39-7ce54fd48747")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SN74AXC4T774BQBR"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b02eb5a-6269-4310-a4d3-1441e912165a")
 			(effects
 				(font
 					(size 1 1)
